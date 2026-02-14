@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine Special 💕</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="loginPage" class="page active">
+        <div class="container">
+            <!-- Animated Background -->
+            <div class="background-elements">
+                <!-- Butterflies -->
+                <div class="butterfly" style="left: 10%; top: 20%; animation-delay: 0s;"></div>
+                <div class="butterfly" style="left: 80%; top: 30%; animation-delay: 1s;"></div>
+                <div class="butterfly" style="left: 15%; top: 70%; animation-delay: 2s;"></div>
+                <div class="butterfly" style="left: 85%; top: 60%; animation-delay: 1.5s;"></div>
+                <div class="butterfly" style="left: 50%; top: 10%; animation-delay: 0.5s;"></div>
+                <div class="butterfly" style="left: 30%; top: 85%; animation-delay: 2.5s;"></div>
+                
+                <!-- Hearts -->
+                <div class="heart-bg" style="left: 5%; top: 15%; animation-delay: 0s;">♥</div>
+                <div class="heart-bg" style="left: 90%; top: 25%; animation-delay: 1s;">♥</div>
+                <div class="heart-bg" style="left: 20%; top: 50%; animation-delay: 0.5s;">♥</div>
+                <div class="heart-bg" style="left: 75%; top: 75%; animation-delay: 1.5s;">♥</div>
+                <div class="heart-bg" style="left: 40%; top: 90%; animation-delay: 2s;">♥</div>
+                <div class="heart-bg" style="left: 60%; top: 5%; animation-delay: 0.8s;">♥</div>
+                <div class="heart-bg" style="left: 95%; top: 80%; animation-delay: 1.2s;">♥</div>
+                <div class="heart-bg" style="left: 10%; top: 60%; animation-delay: 1.8s;">♥</div>
+                
+                <!-- Turtles -->
+                <div class="turtle" style="top: 25%; animation-delay: 0s;"></div>
+                <div class="turtle" style="top: 50%; animation-delay: 3s;"></div>
+                <div class="turtle" style="top: 75%; animation-delay: 6s;"></div>
+                <div class="turtle" style="top: 35%; animation-delay: 9s;"></div>
+            </div>
+
+            <!-- Login Card -->
+            <div class="card" id="loginCard">
+                <div class="header-icon">
+                    <div class="icon-glow"></div>
+                    <div class="icon-circle">
+                        <span class="heart-icon">♥</span>
+                    </div>
+                </div>
+                
+                <h1 class="title gradient-text">Valentine Special</h1>
+                <p class="subtitle">
+                    <span class="sparkle">✨</span>
+                    Masuk untuk melihat pesan spesial
+                    <span class="sparkle">✨</span>
+                </p>
+                
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" placeholder="Masukkan username" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Masukkan password" required>
+                    </div>
+                    
+                    <div id="errorMessage" class="error-message"></div>
+                    
+                    <button type="submit" class="btn-submit">
+                        <span>Masuk</span>
+                        <span class="heart-icon">♥</span>
+                    </button>
+                </form>
+                
+                <p class="hint">✨ Pesan spesial menantimu di dalam ✨</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Valentine Page -->
+    <div id="valentinePage" class="page">
+        <div class="container">
+            <!-- Confetti Container -->
+            <div id="confettiContainer" class="confetti-container"></div>
+            
+            <!-- Floating Messages Container -->
+            <div id="floatingMessages" class="floating-messages"></div>
+            
+            <!-- Animated Background -->
+            <div class="background-elements">
+                <!-- Butterflies -->
+                <div class="butterfly clickable" style="left: 10%; top: 20%; animation-delay: 0s;"></div>
+                <div class="butterfly clickable" style="left: 80%; top: 30%; animation-delay: 1.5s;"></div>
+                <div class="butterfly clickable" style="left: 15%; top: 70%; animation-delay: 3s;"></div>
+                <div class="butterfly clickable" style="left: 85%; top: 60%; animation-delay: 2s;"></div>
+                <div class="butterfly clickable" style="left: 50%; top: 10%; animation-delay: 0.5s;"></div>
+                <div class="butterfly clickable" style="left: 30%; top: 85%; animation-delay: 2.5s;"></div>
+                <div class="butterfly clickable" style="left: 65%; top: 40%; animation-delay: 1s;"></div>
+                <div class="butterfly clickable" style="left: 25%; top: 55%; animation-delay: 3.5s;"></div>
+                
+                <!-- Turtles -->
+                <div class="turtle" style="top: 25%; animation-delay: 0s;"></div>
+                <div class="turtle" style="top: 50%; animation-delay: 3s;"></div>
+                <div class="turtle" style="top: 75%; animation-delay: 6s;"></div>
+                <div class="turtle" style="top: 35%; animation-delay: 9s;"></div>
+                <div class="turtle" style="top: 60%; animation-delay: 12s;"></div>
+            </div>
+
+            <!-- Main Content Card -->
+            <div class="card valentine-card">
+                <div class="header-icon-top">
+                    <div class="sparkle-icon">✨</div>
+                </div>
+                
+                <div class="valentine-header">
+                    <h1 class="title-large gradient-text-animated">Happy Valentine's Day</h1>
+                    <div class="date-badge">
+                        <span class="heart-small">♥</span>
+                        <span>14 FEBRUARI 2026</span>
+                        <span class="heart-small">♥</span>
+                    </div>
+                </div>
+                
+                <div class="message-box">
+                    <p class="message-text">
+                        Valentine bukan cuma soal cinta pasangan, tapi juga tentang orang-orang yang setia
+                        tinggal. Terima kasih karena kalian memilih tetap di sini, di sisi aku. Semoga semesta
+                        selalu baik sama persahabatan kita.
+                    </p>
+                    <p class="message-footer">💕 Untuk sahabat-sahabatku tersayang 💕</p>
+                </div>
+                
+                <div class="interactive-section">
+                    <p class="interactive-hint">✨ Klik hati-hati di bawah untuk kejutan kecil! ✨</p>
+                    <div class="hearts-grid" id="heartsGrid">
+                        <button class="heart-button" data-index="0">
+                            <span class="heart-icon">♥</span>
+                        </button>
+                        <button class="heart-button" data-index="1">
+                            <span class="heart-icon">♥</span>
+                        </button>
+                        <button class="heart-button" data-index="2">
+                            <span class="heart-icon">♥</span>
+                        </button>
+                        <button class="heart-button" data-index="3">
+                            <span class="heart-icon">♥</span>
+                        </button>
+                        <button class="heart-button" data-index="4">
+                            <span class="heart-icon">♥</span>
+                        </button>
+                        <button class="heart-button" data-index="5">
+                            <span class="heart-icon">♥</span>
+                        </button>
+                        <button class="heart-button" data-index="6">
+                            <span class="heart-icon">♥</span>
+                        </button>
+                        <button class="heart-button" data-index="7">
+                            <span class="heart-icon">♥</span>
+                        </button>
+                    </div>
+                    <div id="completionMessage" class="completion-message"></div>
+                </div>
+                
+                <div class="footer-decorations">
+                    <div class="butterfly-icon animated">🦋</div>
+                    <div class="heart-icon-large pulse">♥</div>
+                    <div class="turtle-icon">🐢</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
